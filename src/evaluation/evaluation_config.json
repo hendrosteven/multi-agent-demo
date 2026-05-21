@@ -1,0 +1,14 @@
+[
+    {
+        "question": "Create Javascript Express middleware",
+        "expectedRoute": "coding"
+    },
+    {
+        "question": "Analyze sales data",
+        "expectedRoute": "data"
+    },
+    {
+        "question": "What time is it now?",
+        "expectedRoute": "tool"
+    }
+]
